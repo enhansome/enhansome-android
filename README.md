@@ -8,7 +8,7 @@
   <img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" />
 </p>
 
-A curated list of awesome Android libraries and resources. For general Java libraries have a look at [awesome-java](https://github.com/akullpp/awesome-java) ⭐ 49,683 | 🐛 59 | 📅 2026-09-23.
+A curated list of awesome Android libraries and resources. For general Java libraries have a look at [awesome-java](https://github.com/akullpp/awesome-java) ⭐ 49,691 | 🐛 60 | 📅 2026-09-23.
 
 Awesome-Android is an amazing list for people who need a certain feature on their app, so the best ways to use are:
 
@@ -63,16 +63,16 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 
 ### Jetpack Compose
 
-* [Haze](https://github.com/chrisbanes/haze) ⭐ 2,708 | 🐛 11 | 🌐 Kotlin | 📅 2026-12-01 - Blur and frosted-glass effects for Jetpack Compose and Compose Multiplatform.
+* [Haze](https://github.com/chrisbanes/haze) ⭐ 2,712 | 🐛 18 | 🌐 Kotlin | 📅 2026-12-03 - Blur and frosted-glass effects for Jetpack Compose and Compose Multiplatform.
 * [Showkase](https://github.com/airbnb/Showkase) ⭐ 2,323 | 🐛 69 | 🌐 Kotlin | 📅 2026-10-26 - Annotation-processor-based browser for your Jetpack Compose UI elements, colors and typography.
 * [Jetpack Compose](https://developer.android.com/compose) - Modern toolkit for building native Android UI with declarative Kotlin APIs and Material 3 support.
 
 ### Architecture
 
-* [Store](https://github.com/MobileNativeFoundation/Store) ⭐ 3,428 | 🐛 60 | 🌐 Kotlin | 📅 2026-11-28 - Kotlin Multiplatform library for loading, caching and syncing data with a Flow-based API.
+* [Store](https://github.com/MobileNativeFoundation/Store) ⭐ 3,428 | 🐛 60 | 🌐 Kotlin | 📅 2026-12-02 - Kotlin Multiplatform library for loading, caching and syncing data with a Flow-based API.
 * [Decompose](https://github.com/arkivanov/Decompose) ⭐ 2,887 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-27 - Kotlin Multiplatform library for breaking down your code into lifecycle-aware business logic components.
-* [Molecule](https://github.com/cashapp/molecule) ⭐ 2,249 | 🐛 30 | 🌐 Kotlin | 📅 2026-11-30 - Build a StateFlow or Flow stream using Jetpack Compose runtime.
-* [Circuit](https://github.com/slackhq/circuit) ⭐ 1,866 | 🐛 11 | 🌐 Kotlin | 📅 2026-12-01 - Modern architecture framework for building Android apps with Compose.
+* [Molecule](https://github.com/cashapp/molecule) ⭐ 2,249 | 🐛 30 | 🌐 Kotlin | 📅 2026-12-03 - Build a StateFlow or Flow stream using Jetpack Compose runtime.
+* [Circuit](https://github.com/slackhq/circuit) ⭐ 1,867 | 🐛 14 | 🌐 Kotlin | 📅 2026-12-03 - Modern architecture framework for building Android apps with Compose.
 
 ### Charts
 
@@ -85,35 +85,35 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 
 ### Dependency Injection
 
-* [Dagger 2](https://github.com/google/dagger) ⭐ 17,690 | 🐛 372 | 🌐 Java | 📅 2026-12-01 - A fast dependency injector for Android and Java.
+* [Dagger 2](https://github.com/google/dagger) ⭐ 17,690 | 🐛 375 | 🌐 Java | 📅 2026-12-03 - A fast dependency injector for Android and Java.
 * [Hilt](https://developer.android.com/training/dependency-injection/hilt-android) - Official dependency injection library built on top of Dagger for Android.
 * [Koin](https://insert-koin.io/) - Lightweight dependency injection framework for Kotlin.
 
 ### Game Development
 
-* [Godot](https://github.com/godotengine/godot) ⭐ 121,295 | 🐛 19,176 | 🌐 C++ | 📅 2026-12-02 - Cross-platform 2/3D game engine with an IDE and under MIT license.
-* [Libgdx](https://libgdx.com/) - Cross-platform game engine and SDK. [Open Source](https://github.com/libgdx/libgdx) ⭐ 25,583 | 🐛 341 | 🌐 Java | 📅 2026-11-30
+* [Godot](https://github.com/godotengine/godot) ⭐ 121,375 | 🐛 19,202 | 🌐 C++ | 📅 2026-12-02 - Cross-platform 2/3D game engine with an IDE and under MIT license.
+* [Libgdx](https://libgdx.com/) - Cross-platform game engine and SDK. [Open Source](https://github.com/libgdx/libgdx) ⭐ 25,589 | 🐛 342 | 🌐 Java | 📅 2026-11-30
 * [Vuforia](https://www.ptc.com/en/products/vuforia) - Augmented Reality library. *Commercial*
 * [Unity](https://unity.com/features/multiplatform) - Cross-platform game creation system. *Commercial*
 
 ### Security
 
-* [Google Tink](https://github.com/tink-crypto/tink-java) ⭐ 318 | 🐛 19 | 🌐 Java | 📅 2026-12-01 - Multi-language cross-platform cryptography library providing secure APIs for common cryptographic tasks.
+* [Google Tink](https://github.com/tink-crypto/tink-java) ⭐ 318 | 🐛 19 | 🌐 Java | 📅 2026-12-02 - Multi-language cross-platform cryptography library providing secure APIs for common cryptographic tasks.
 
 ### GUI
 
-* [Lottie](https://github.com/airbnb/lottie-android) ⭐ 35,790 | 🐛 85 | 🌐 Java | 📅 2026-02-15 - Library for rendering After Effects animations natively on Android.
-* [Glide](https://github.com/bumptech/glide) ⭐ 34,996 | 🐛 698 | 🌐 Java | 📅 2026-12-02 - An image loading and caching library for Android focused on smooth scrolling, Recommended by Google.
-* [Material Components for Android](https://github.com/material-components/material-components-android) ⭐ 17,496 | 🐛 804 | 🌐 Java | 📅 2026-12-01 - Modular and customizable Material Design UI components for Android.
-* [Fresco](https://github.com/meta/fresco) ⭐ 17,167 | 🐛 266 | 🌐 Kotlin | 📅 2026-12-01 - An Android library for managing images and the memory they use.
-* [Coil](https://github.com/coil-kt/coil) ⭐ 11,968 | 🐛 65 | 🌐 Kotlin | 📅 2026-12-01 - Image loading for Android backed by Kotlin Coroutines.
-* [MaterialDrawer](https://github.com/mikepenz/MaterialDrawer) ⭐ 11,646 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-30 - Simple take on a material design navigation drawer.
-* [AppIntro](https://github.com/AppIntro/AppIntro) ⭐ 10,567 | 🐛 42 | 🌐 Kotlin | 📅 2026-11-30 - Library for creating beautiful intro slides for your app.
-* [Litho (By Meta)](https://github.com/meta/litho) ⭐ 7,807 | 🐛 117 | 🌐 Kotlin | 📅 2026-12-01 - A declarative framework for building efficient UIs on Android.
+* [Lottie](https://github.com/airbnb/lottie-android) ⭐ 35,791 | 🐛 85 | 🌐 Java | 📅 2026-02-15 - Library for rendering After Effects animations natively on Android.
+* [Glide](https://github.com/bumptech/glide) ⭐ 34,995 | 🐛 702 | 🌐 Java | 📅 2026-12-02 - An image loading and caching library for Android focused on smooth scrolling, Recommended by Google.
+* [Material Components for Android](https://github.com/material-components/material-components-android) ⭐ 17,498 | 🐛 804 | 🌐 Java | 📅 2026-12-01 - Modular and customizable Material Design UI components for Android.
+* [Fresco](https://github.com/meta/fresco) ⭐ 17,169 | 🐛 266 | 🌐 Kotlin | 📅 2026-12-03 - An Android library for managing images and the memory they use.
+* [Coil](https://github.com/coil-kt/coil) ⭐ 11,968 | 🐛 65 | 🌐 Kotlin | 📅 2026-12-03 - Image loading for Android backed by Kotlin Coroutines.
+* [MaterialDrawer](https://github.com/mikepenz/MaterialDrawer) ⭐ 11,647 | 🐛 11 | 🌐 Kotlin | 📅 2026-11-30 - Simple take on a material design navigation drawer.
+* [AppIntro](https://github.com/AppIntro/AppIntro) ⭐ 10,568 | 🐛 43 | 🌐 Kotlin | 📅 2026-12-02 - Library for creating beautiful intro slides for your app.
+* [Litho (By Meta)](https://github.com/meta/litho) ⭐ 7,808 | 🐛 117 | 🌐 Kotlin | 📅 2026-12-03 - A declarative framework for building efficient UIs on Android.
 * [Compressor](https://github.com/zetbaitsu/Compressor) ⭐ 7,234 | 🐛 140 | 🌐 Kotlin | 📅 2026-03-05 - Lightweight and powerful Android image compression library.
 * [TapTargetView](https://github.com/KeepSafe/TapTargetView) ⭐ 5,453 | 🐛 58 | 🌐 Java | 📅 2024-10-08 - An implementation of tap targets from the Material Design guidelines for feature discovery.
 * [Material Dots Indicators](https://github.com/tommybuonomo/dotsindicator) ⭐ 3,605 | 🐛 7 | 🌐 Kotlin | 📅 2026-10-11 - Three Material Dots Indicators styles for View Pagers.
-* [Media3 (ExoPlayer)](https://github.com/androidx/media) ⭐ 3,104 | 🐛 971 | 🌐 Java | 📅 2026-12-02 - Jetpack Media3 support libraries for media use cases, including ExoPlayer, an extensible media player for Android.
+* [Media3 (ExoPlayer)](https://github.com/androidx/media) ⭐ 3,104 | 🐛 973 | 🌐 Java | 📅 2026-12-02 - Jetpack Media3 support libraries for media use cases, including ExoPlayer, an extensible media player for Android.
 * [Landscapist](https://github.com/skydoves/landscapist) ⭐ 2,588 | 🐛 9 | 🌐 Kotlin | 📅 2026-11-27 - Image loading for Jetpack Compose and Kotlin Multiplatform with Coil, Glide and Fresco as backends.
 * [Navigation](https://developer.android.com/guide/navigation) - Framework for building in-app navigation with type-safe argument passing.
 * [Pull to refresh](https://developer.android.com/reference/androidx/swiperefreshlayout/widget/SwipeRefreshLayout) - A swipe refresh layout is available in AndroidX.
@@ -121,41 +121,41 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 
 ### JSON
 
-* [Gson](https://github.com/google/gson) ⭐ 24,241 | 🐛 337 | 🌐 Java | 📅 2026-12-01 - Java library used for serializing and deserializing Java objects from and into JSON.
-* [Moshi](https://github.com/square/moshi) ⭐ 10,168 | 🐛 118 | 🌐 Kotlin | 📅 2026-11-27 - A modern JSON library for Android and Java.
+* [Gson](https://github.com/google/gson) ⭐ 24,241 | 🐛 338 | 🌐 Java | 📅 2026-12-01 - Java library used for serializing and deserializing Java objects from and into JSON.
+* [Moshi](https://github.com/square/moshi) ⭐ 10,167 | 🐛 118 | 🌐 Kotlin | 📅 2026-12-03 - A modern JSON library for Android and Java.
 * [Jackson JSON Processor](https://github.com/FasterXML/jackson) ⭐ 9,841 | 🐛 0 | 📅 2026-11-29 - High-performance JSON processor.
-* [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) ⭐ 5,951 | 🐛 311 | 🌐 Kotlin | 📅 2026-12-01 - Kotlin multiplatform serialization library with JSON support.
+* [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) ⭐ 5,952 | 🐛 310 | 🌐 Kotlin | 📅 2026-12-02 - Kotlin multiplatform serialization library with JSON support.
 
 ### Crash monitoring
 
-* [Measure](https://github.com/measure-sh/measure/) ⭐ 1,463 | 🐛 87 | 🌐 TypeScript | 📅 2026-12-01 - Open source tool to monitor crashes, ANRs, and performance of mobile apps. Can be self-hosted.
-* [Sentry Android](https://github.com/getsentry/sentry-java) ⭐ 1,361 | 🐛 332 | 🌐 Kotlin | 📅 2026-12-01 - Open source error tracking with real-time crash reporting. *Commercial (has free tier)*
+* [Measure](https://github.com/measure-sh/measure/) ⭐ 1,465 | 🐛 89 | 🌐 TypeScript | 📅 2026-12-03 - Open source tool to monitor crashes, ANRs, and performance of mobile apps. Can be self-hosted.
+* [Sentry Android](https://github.com/getsentry/sentry-java) ⭐ 1,361 | 🐛 329 | 🌐 Kotlin | 📅 2026-12-03 - Open source error tracking with real-time crash reporting. *Commercial (has free tier)*
 * [Bugsnag](https://www.bugsnag.com/) - Cross platform error monitoring. Free tier. Support for SDK & NDK. Error reports include data on device, release, user, and allows arbitrary data. *Commercial*
 * [Firebase Crashlytics](https://firebase.google.com/products/crashlytics) - Easy crash reporting solution. *Commercial (has free tier)*
 
 ### Networking
 
-* [OkHttp](https://github.com/lysine-dev/okhttp) ⭐ 47,126 | 🐛 132 | 🌐 Kotlin | 📅 2026-12-01 - An HTTP+SPDY client for Android and Java applications (continued project).
-* [Retrofit](https://github.com/lysine-dev/retrofit) ⭐ 43,947 | 🐛 149 | 🌐 Java | 📅 2026-11-30 - Turns your REST API into a Java interface (continued project).
-* [Ktor Client](https://github.com/ktorio/ktor) ⭐ 14,587 | 🐛 136 | 🌐 Kotlin | 📅 2026-12-01 - Asynchronous HTTP client for Kotlin with multiplatform support.
-* [Fast-Android-Networking](https://github.com/amitshekhariitbhu/Fast-Android-Networking) ⭐ 5,945 | 🐛 235 | 🌐 Java | 📅 2026-02-05 - A Complete Fast Android Networking Library that also support HTTP/2.
-* [Wire](https://github.com/square/wire) ⭐ 4,439 | 🐛 166 | 🌐 Kotlin | 📅 2026-12-02 - Protocol buffers and gRPC for Kotlin, Java and Kotlin Multiplatform.
+* [OkHttp](https://github.com/lysine-dev/okhttp) ⭐ 47,124 | 🐛 134 | 🌐 Kotlin | 📅 2026-12-02 - An HTTP+SPDY client for Android and Java applications (continued project).
+* [Retrofit](https://github.com/lysine-dev/retrofit) ⭐ 43,945 | 🐛 149 | 🌐 Java | 📅 2026-12-02 - Turns your REST API into a Java interface (continued project).
+* [Ktor Client](https://github.com/ktorio/ktor) ⭐ 14,585 | 🐛 130 | 🌐 Kotlin | 📅 2026-12-02 - Asynchronous HTTP client for Kotlin with multiplatform support.
+* [Fast-Android-Networking](https://github.com/amitshekhariitbhu/Fast-Android-Networking) ⭐ 5,946 | 🐛 235 | 🌐 Java | 📅 2026-02-05 - A Complete Fast Android Networking Library that also support HTTP/2.
+* [Wire](https://github.com/square/wire) ⭐ 4,439 | 🐛 165 | 🌐 Kotlin | 📅 2026-12-02 - Protocol buffers and gRPC for Kotlin, Java and Kotlin Multiplatform.
 * [Apollo Kotlin](https://github.com/apollographql/apollo-kotlin) ⭐ 3,974 | 🐛 111 | 🌐 Kotlin | 📅 2026-11-24 - Strongly-typed GraphQL client for Kotlin and Java.
 * [Android Volley](https://google.github.io/volley/) - Official Android HTTP library that makes networking for easier and faster.
 
 ### Logger
 
 * [logger](https://github.com/orhanobut/logger) ⭐ 13,824 | 🐛 81 | 🌐 Kotlin | 📅 2026-10-03 - Simple, pretty and powerful logger for Android.
-* [timber](https://github.com/JakeWharton/timber) ⭐ 10,856 | 🐛 63 | 🌐 Kotlin | 📅 2026-11-28 - A logger with a small, extensible API which provides utility on top of Android's normal Log class.
+* [timber](https://github.com/JakeWharton/timber) ⭐ 10,856 | 🐛 63 | 🌐 Kotlin | 📅 2026-12-02 - A logger with a small, extensible API which provides utility on top of Android's normal Log class.
 * [LoggingInterceptor](https://github.com/ihsanbal/LoggingInterceptor) ⭐ 1,361 | 🐛 1 | 🌐 Kotlin | 📅 2026-02-19 - An OkHttp interceptor which pretty logs request and response data.
 * [Logback Android](https://github.com/tony19/logback-android) ⭐ 1,263 | 🐛 14 | 🌐 Java | 📅 2026-12-01 - Logback port to Android which provides a highly configurable logging framework for Android apps.
-* [Kermit](https://github.com/touchlab/Kermit) ⭐ 1,047 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-25 - Kotlin Multiplatform logging library with support for multiple platforms.
+* [Kermit](https://github.com/touchlab/Kermit) ⭐ 1,048 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-25 - Kotlin Multiplatform logging library with support for multiple platforms.
 
 ### Database
 
-* [SQLDelight](https://github.com/sqldelight/sqldelight) ⭐ 6,906 | 🐛 373 | 🌐 Kotlin | 📅 2026-11-18 - Generates typesafe Kotlin APIs from SQL statements with Kotlin Multiplatform support.
+* [SQLDelight](https://github.com/sqldelight/sqldelight) ⭐ 6,908 | 🐛 373 | 🌐 Kotlin | 📅 2026-11-18 - Generates typesafe Kotlin APIs from SQL statements with Kotlin Multiplatform support.
 * [DBFlow](https://github.com/agrosner/DBFlow) ⭐ 4,840 | 🐛 48 | 🌐 Kotlin | 📅 2026-08-23 - Fast and powerful ORM with compile-time annotation processing.
-* [ObjectBox](https://github.com/objectbox/objectbox-java) ⭐ 4,631 | 🐛 146 | 🌐 Java | 📅 2026-11-17 - Simple but powerful object database, optimized for performance & mobile.
+* [ObjectBox](https://github.com/objectbox/objectbox-java) ⭐ 4,630 | 🐛 146 | 🌐 Java | 📅 2026-11-17 - Simple but powerful object database, optimized for performance & mobile.
 * [requery](https://github.com/requery/requery) ⭐ 3,119 | 🐛 170 | 🌐 Java | 📅 2026-02-09 - Compile time ORM and SQL query library for Java & Android.
 * [DbInspector](https://github.com/infinum/android_dbinspector) ⭐ 954 | 🐛 8 | 🌐 Kotlin | 📅 2026-12-01 - Provides a simple way to view the contents of the in-app database for debugging purposes.
 * [Nitrite Database](https://github.com/nitrite/nitrite-java) ⭐ 920 | 🐛 4 | 🌐 Java | 📅 2026-11-30 - A NoSQL embedded document store for Android with MongoDB like API.
@@ -163,15 +163,15 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 
 ### Testing
 
-* [Maestro](https://github.com/mobile-dev-inc/maestro) ⭐ 16,576 | 🐛 467 | 🌐 Kotlin | 📅 2026-12-01 - Mobile UI testing framework for end-to-end testing with simple YAML-based syntax.
-* [e2e](https://github.com/e2e-inc/e2e) ⭐ 14,554 | 🐛 150 | 🌐 TypeScript | 📅 2026-12-02 - End-to-end testing framework for Android and web apps that combines natural-language agent steps with locator-based assertions.
-* [MockK](https://github.com/mockk/mockk) ⭐ 5,771 | 🐛 240 | 🌐 Kotlin | 📅 2026-12-01 - Mocking library for Kotlin with natural syntax and comprehensive DSL.
+* [Maestro](https://github.com/mobile-dev-inc/maestro) ⭐ 16,592 | 🐛 466 | 🌐 Kotlin | 📅 2026-12-03 - Mobile UI testing framework for end-to-end testing with simple YAML-based syntax.
+* [e2e](https://github.com/e2e-inc/e2e) ⭐ 14,636 | 🐛 151 | 🌐 TypeScript | 📅 2026-12-03 - End-to-end testing framework for Android and web apps that combines natural-language agent steps with locator-based assertions.
+* [MockK](https://github.com/mockk/mockk) ⭐ 5,772 | 🐛 236 | 🌐 Kotlin | 📅 2026-12-02 - Mocking library for Kotlin with natural syntax and comprehensive DSL.
 * [Kotest](https://github.com/kotest/kotest) ⭐ 4,792 | 🐛 42 | 🌐 Kotlin | 📅 2026-12-01 - Flexible and comprehensive testing framework for Kotlin with multiple testing styles.
-* [Turbine](https://github.com/cashapp/turbine) ⭐ 2,869 | 🐛 19 | 🌐 Kotlin | 📅 2026-11-27 - Testing library for Kotlin Flows with simple and expressive assertions.
-* [Paparazzi](https://github.com/cashapp/paparazzi) ⭐ 2,645 | 🐛 204 | 🌐 Kotlin | 📅 2026-12-01 - Render Android screens as images for snapshot testing without a device or emulator.
+* [Turbine](https://github.com/cashapp/turbine) ⭐ 2,869 | 🐛 19 | 🌐 Kotlin | 📅 2026-12-03 - Testing library for Kotlin Flows with simple and expressive assertions.
+* [Paparazzi](https://github.com/cashapp/paparazzi) ⭐ 2,646 | 🐛 205 | 🌐 Kotlin | 📅 2026-12-03 - Render Android screens as images for snapshot testing without a device or emulator.
 * [AndroidX Test](https://github.com/android/android-test) ⭐ 1,231 | 🐛 246 | 🌐 Java | 📅 2026-12-01 - Testing libraries for Android including JUnit rules and Espresso APIs.
-* [Roborazzi](https://github.com/takahirom/roborazzi) ⭐ 1,094 | 🐛 155 | 🌐 Kotlin | 📅 2026-12-02 - Screenshot testing library for Android using Robolectric.
-* [Droidline](https://github.com/KnifeLemon/Droidline) ⭐ 575 | 🐛 0 | 🌐 Go | 📅 2026-11-03 - Automate real Android phones from Python, Node.js, C# or a CLI over Wi-Fi, without ADB or root.
+* [Roborazzi](https://github.com/takahirom/roborazzi) ⭐ 1,095 | 🐛 157 | 🌐 Kotlin | 📅 2026-12-03 - Screenshot testing library for Android using Robolectric.
+* [Droidline](https://github.com/KnifeLemon/Droidline) ⭐ 576 | 🐛 0 | 🌐 Go | 📅 2026-11-03 - Automate real Android phones from Python, Node.js, C# or a CLI over Wi-Fi, without ADB or root.
 * [Ghost in the Droid](https://github.com/ghost-in-the-droid/android-agent) ⭐ 438 | 🐛 7 | 🌐 Python | 📅 2026-11-15 - Python MCP server for AI agent control of Android and iOS devices via ADB and WebDriverAgent.
 * [Espresso](https://developer.android.com/training/testing/espresso) - Official Android UI testing framework for writing reliable UI tests.
 * [Roboletric](https://robolectric.org/) - Unit test framework to run tests inside the JVM on your workstation, not in the emulator.
@@ -183,29 +183,29 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 
 ### Maps
 
-* [android-maps-utils](https://github.com/googlemaps/android-maps-utils) ⭐ 3,623 | 🐛 37 | 🌐 Kotlin | 📅 2026-12-01 - Utility library for Google Maps Android API with features like marker clustering and heat maps.
-* [Maps Compose](https://github.com/googlemaps/android-maps-compose) ⭐ 1,318 | 🐛 86 | 🌐 Kotlin | 📅 2026-12-01 - Jetpack Compose components for Google Maps.
+* [android-maps-utils](https://github.com/googlemaps/android-maps-utils) ⭐ 3,623 | 🐛 35 | 🌐 Kotlin | 📅 2026-12-03 - Utility library for Google Maps Android API with features like marker clustering and heat maps.
+* [Maps Compose](https://github.com/googlemaps/android-maps-compose) ⭐ 1,319 | 🐛 87 | 🌐 Kotlin | 📅 2026-12-03 - Jetpack Compose components for Google Maps.
 
 ### Utility
 
-* [LeakCanary](https://github.com/square/leakcanary) ⭐ 30,018 | 🐛 138 | 🌐 Kotlin | 📅 2026-11-26 - Catch memory leaks as they occur.
+* [LeakCanary](https://github.com/square/leakcanary) ⭐ 30,018 | 🐛 136 | 🌐 Kotlin | 📅 2026-11-26 - Catch memory leaks as they occur.
 * [Byte Buddy](https://bytebuddy.net) - Runtime code generation library with support for Android.
 
 ### Debugging Tools
 
-* [scrcpy](https://github.com/Genymobile/scrcpy) ⭐ 156,296 | 🐛 2,965 | 🌐 C | 📅 2026-12-01 - Display and control Android devices connected via USB or TCP/IP.
+* [scrcpy](https://github.com/Genymobile/scrcpy) ⭐ 156,428 | 🐛 2,966 | 🌐 C | 📅 2026-12-01 - Display and control Android devices connected via USB or TCP/IP.
 * [Android Debug Bridge - ADB](https://github.com/mzlogin/awesome-adb/blob/master/README.en.md) ⭐ 12,563 | 🐛 55 | 📅 2026-09-29 - A command-line tool to assist in debugging Android-powered devices.
-* [Android Debug Database](https://github.com/amitshekhariitbhu/Android-Debug-Database) ⭐ 8,717 | 🐛 83 | 🌐 Java | 📅 2026-02-05 - Powerful library for debugging databases and shared preferences in Android applications.
+* [Android Debug Database](https://github.com/amitshekhariitbhu/Android-Debug-Database) ⭐ 8,718 | 🐛 83 | 🌐 Java | 📅 2026-02-05 - Powerful library for debugging databases and shared preferences in Android applications.
 * [Pidcat](https://github.com/JakeWharton/pidcat) ⭐ 4,955 | 🐛 66 | 🌐 Python | 📅 2024-05-10 - A colored command-line ADB wrapper that only shows log entries for a specific application package.
-* [Chucker](https://github.com/ChuckerTeam/chucker) ⭐ 4,593 | 🐛 85 | 🌐 Kotlin | 📅 2026-11-20 - An HTTP inspector for Android & OkHTTP (like Charles but on device).
+* [Chucker](https://github.com/ChuckerTeam/chucker) ⭐ 4,595 | 🐛 85 | 🌐 Kotlin | 📅 2026-12-02 - An HTTP inspector for Android & OkHTTP (like Charles but on device).
 * [ADB Enhanced](https://github.com/ashishb/adb-enhanced) ⭐ 1,407 | 🐛 2 | 🌐 Python | 📅 2026-11-29 - A command-line wrapper around ADB for developers, so that, developers don't have to remember esoteric version-dependent commands.
 * [Linx](https://github.com/pedrovgs/Lynx) ⭐ 789 | 🐛 9 | 🌐 Java | 📅 2026-01-16 - Show logcat inside the device for debug builds.
 * [handsets](https://github.com/elliotgao2/handsets) ⭐ 124 | 🐛 3 | 🌐 Rust | 📅 2026-06-01 - Android control CLI that drives devices over ADB with no APK required.
 
 ### Wireless
 
-* [Nordic Android-BLE-Library](https://github.com/nordicsemi/Android-BLE-Library) ⭐ 2,434 | 🐛 60 | 🌐 Java | 📅 2026-11-19 - Android BLE library from Nordic Semiconductor for reliable BLE communication.
-* [Kable](https://github.com/JuulLabs/kable) ⭐ 1,207 | 🐛 62 | 🌐 Kotlin | 📅 2026-12-01 - Kotlin Asynchronous Bluetooth Low Energy library for Android and other platforms.
+* [Nordic Android-BLE-Library](https://github.com/nordicsemi/Android-BLE-Library) ⭐ 2,434 | 🐛 60 | 🌐 Java | 📅 2026-12-03 - Android BLE library from Nordic Semiconductor for reliable BLE communication.
+* [Kable](https://github.com/JuulLabs/kable) ⭐ 1,207 | 🐛 62 | 🌐 Kotlin | 📅 2026-12-03 - Kotlin Asynchronous Bluetooth Low Energy library for Android and other platforms.
 
 ### Chat & Messaging
 
@@ -213,7 +213,7 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 
 ### Date & Time
 
-* [kotlinx-datetime](https://github.com/Kotlin/kotlinx-datetime) ⭐ 2,823 | 🐛 40 | 🌐 Kotlin | 📅 2026-12-01 - A multiplatform Kotlin library for working with date and time.
+* [kotlinx-datetime](https://github.com/Kotlin/kotlinx-datetime) ⭐ 2,823 | 🐛 41 | 🌐 Kotlin | 📅 2026-12-02 - A multiplatform Kotlin library for working with date and time.
 
 ### Payments
 
@@ -227,21 +227,21 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 
 ### Code Quality
 
-* [Detekt](https://github.com/detekt/detekt) ⭐ 7,127 | 🐛 168 | 🌐 Kotlin | 📅 2026-12-01 - Static code analysis tool for Kotlin with over 200 built-in rules.
-* [ktlint](https://github.com/ktlint/ktlint) ⭐ 6,791 | 🐛 12 | 🌐 Kotlin | 📅 2026-12-01 - Anti-bikeshedding Kotlin linter with built-in formatter.
-* [Spotless](https://github.com/diffplug/spotless) ⭐ 5,747 | 🐛 252 | 🌐 Java | 📅 2026-11-29 - Code formatter that supports multiple languages and can enforce consistent formatting in builds.
+* [Detekt](https://github.com/detekt/detekt) ⭐ 7,126 | 🐛 169 | 🌐 Kotlin | 📅 2026-12-02 - Static code analysis tool for Kotlin with over 200 built-in rules.
+* [ktlint](https://github.com/ktlint/ktlint) ⭐ 6,792 | 🐛 9 | 🌐 Kotlin | 📅 2026-12-02 - Anti-bikeshedding Kotlin linter with built-in formatter.
+* [Spotless](https://github.com/diffplug/spotless) ⭐ 5,748 | 🐛 255 | 🌐 Java | 📅 2026-12-03 - Code formatter that supports multiple languages and can enforce consistent formatting in builds.
 
 ### Other
 
-* [Guava: Google Core Libraries for Java](https://github.com/google/guava) ⭐ 51,930 | 🐛 784 | 🌐 Java | 📅 2026-12-01 - Collections, caching, primitives support, concurrency libraries, common annotations, string processing, I/O, and so forth.
-* [RxJava](https://github.com/ReactiveX/RxJava) ⭐ 48,149 | 🐛 12 | 🌐 Java | 📅 2026-12-01 - Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM.
-* [RxAndroid](https://github.com/ReactiveX/RxAndroid) ⭐ 19,891 | 🐛 1 | 🌐 Java | 📅 2026-11-02 - Adds minimum RxJava bindings for easy writing of reactive Android java code.
+* [Guava: Google Core Libraries for Java](https://github.com/google/guava) ⭐ 51,923 | 🐛 779 | 🌐 Java | 📅 2026-12-03 - Collections, caching, primitives support, concurrency libraries, common annotations, string processing, I/O, and so forth.
+* [RxJava](https://github.com/ReactiveX/RxJava) ⭐ 48,149 | 🐛 11 | 🌐 Java | 📅 2026-12-02 - Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM.
+* [RxAndroid](https://github.com/ReactiveX/RxAndroid) ⭐ 19,892 | 🐛 1 | 🌐 Java | 📅 2026-11-02 - Adds minimum RxJava bindings for easy writing of reactive Android java code.
 * [Kotlin Coroutines](https://github.com/Kotlin/kotlinx.coroutines) ⭐ 13,819 | 🐛 347 | 🌐 Kotlin | 📅 2026-12-01 - Library for asynchronous programming with coroutines and Flow for reactive streams.
-* [Arrow](https://github.com/arrow-kt/arrow) ⭐ 6,590 | 🐛 21 | 🌐 Kotlin | 📅 2026-12-01 - Functional companion to Kotlin's Standard Library with typed functional programming support.
+* [Arrow](https://github.com/arrow-kt/arrow) ⭐ 6,590 | 🐛 21 | 🌐 Kotlin | 📅 2026-12-03 - Functional companion to Kotlin's Standard Library with typed functional programming support.
 * [AboutLibraries](https://github.com/mikepenz/AboutLibraries) ⭐ 4,524 | 🐛 8 | 🌐 Kotlin | 📅 2026-11-30 - Automatically generates an About this app section, with a list of used libraries.
-* [KSP](https://github.com/google/ksp) ⭐ 3,482 | 🐛 182 | 🌐 Kotlin | 📅 2026-12-01 - Kotlin Symbol Processing API for writing lightweight compiler plugins with better performance than kapt.
-* [refreshVersions](https://github.com/Splitties/refreshVersions) ⭐ 1,706 | 🐛 129 | 🌐 Kotlin | 📅 2025-08-16 - A Kotlin dsl to simplify dependencies management.
-* [Licensee](https://github.com/cashapp/licensee) ⭐ 757 | 🐛 32 | 🌐 Kotlin | 📅 2026-11-27 - Gradle plugin which validates the licenses of your dependency graph match what you expect, or it fails your build!
+* [KSP](https://github.com/google/ksp) ⭐ 3,481 | 🐛 179 | 🌐 Kotlin | 📅 2026-12-03 - Kotlin Symbol Processing API for writing lightweight compiler plugins with better performance than kapt.
+* [refreshVersions](https://github.com/Splitties/refreshVersions) ⭐ 1,706 | 🐛 130 | 🌐 Kotlin | 📅 2025-08-16 - A Kotlin dsl to simplify dependencies management.
+* [Licensee](https://github.com/cashapp/licensee) ⭐ 758 | 🐛 32 | 🌐 Kotlin | 📅 2026-12-03 - Gradle plugin which validates the licenses of your dependency graph match what you expect, or it fails your build!
 * [AndroidX](https://developer.android.com/jetpack/androidx) - The modern Android development toolkit that replaces the Android Support Library, providing backward-compatible versions of Android framework APIs.
 * [WorkManager](https://developer.android.com/topic/libraries/architecture/workmanager) - Schedule deferrable and guaranteed background work with a flexible API.
 * [Paging](https://developer.android.com/topic/libraries/architecture/paging/v3-overview) - Load and display pages of data from a larger dataset with efficient memory usage.
@@ -270,9 +270,9 @@ Awesome-Android is an amazing list for people who need a certain feature on thei
 
 ### Code examples
 
-* [Android Architecture Blueprints](https://github.com/android/architecture-samples) ⭐ 45,917 | 🐛 231 | 🌐 Kotlin | 📅 2026-11-28 - The Android Architecture Blueprints project demonstrates strategies to help solve or avoid common Android problems.
-* [Compose Samples](https://github.com/android/compose-samples) ⭐ 23,595 | 🐛 10 | 🌐 Kotlin | 📅 2026-12-01 - Official sample apps showcasing Jetpack Compose UI toolkit.
-* [Now in Android](https://github.com/android/nowinandroid) ⭐ 22,159 | 🐛 281 | 🌐 Kotlin | 📅 2026-12-01 - Official sample app demonstrating modern Android development best practices.
+* [Android Architecture Blueprints](https://github.com/android/architecture-samples) ⭐ 45,919 | 🐛 231 | 🌐 Kotlin | 📅 2026-12-03 - The Android Architecture Blueprints project demonstrates strategies to help solve or avoid common Android problems.
+* [Compose Samples](https://github.com/android/compose-samples) ⭐ 23,596 | 🐛 10 | 🌐 Kotlin | 📅 2026-12-01 - Official sample apps showcasing Jetpack Compose UI toolkit.
+* [Now in Android](https://github.com/android/nowinandroid) ⭐ 22,162 | 🐛 258 | 🌐 Kotlin | 📅 2026-12-03 - Official sample app demonstrating modern Android development best practices.
 
 ### Podcasts
 
@@ -294,12 +294,12 @@ My personal recommendation is (for now) to use the Android SDK to build a native
 
 ### Cross-Platform
 
-* [React Native](https://github.com/react/react-native) ⭐ 127,034 | 🐛 1,511 | 🌐 C++ | 📅 2026-12-02 - A framework for building native apps with React.
-* [.NET MAUI](https://github.com/dotnet/maui) ⭐ 23,320 | 🐛 1,279 | 🌐 C# | 📅 2026-12-02 - .NET Multi-platform App UI, the evolution of Xamarin.Forms, for building native cross-platform apps with .NET and C#.
-* [Kivy](https://github.com/kivy/kivy) ⭐ 19,029 | 🐛 718 | 🌐 Python | 📅 2026-12-01 - Open source Python framework for Android apps, packaged with Buildozer.
-* [Flet](https://github.com/flet-dev/flet) ⭐ 17,599 | 🐛 200 | 🌐 Python | 📅 2026-12-02 - Build Flutter apps using Python.
-* [Capacitor](https://github.com/ionic-team/capacitor) ⭐ 17,192 | 🐛 150 | 🌐 TypeScript | 📅 2026-11-30 - Build cross-platform Native Progressive Web Apps for iOS, Android, and the web. Very promising Cordova alternative.
-* [BeeWare](https://github.com/beeware/toga) ⭐ 5,431 | 🐛 328 | 🌐 Python | 📅 2026-12-02 - Write native Android apps in Python using Toga and Briefcase.
+* [React Native](https://github.com/react/react-native) ⭐ 127,039 | 🐛 1,520 | 🌐 C++ | 📅 2026-12-03 - A framework for building native apps with React.
+* [.NET MAUI](https://github.com/dotnet/maui) ⭐ 23,319 | 🐛 1,283 | 🌐 C# | 📅 2026-12-03 - .NET Multi-platform App UI, the evolution of Xamarin.Forms, for building native cross-platform apps with .NET and C#.
+* [Kivy](https://github.com/kivy/kivy) ⭐ 19,031 | 🐛 720 | 🌐 Python | 📅 2026-12-02 - Open source Python framework for Android apps, packaged with Buildozer.
+* [Flet](https://github.com/flet-dev/flet) ⭐ 17,600 | 🐛 203 | 🌐 Python | 📅 2026-12-03 - Build Flutter apps using Python.
+* [Capacitor](https://github.com/ionic-team/capacitor) ⭐ 17,206 | 🐛 148 | 🌐 TypeScript | 📅 2026-12-02 - Build cross-platform Native Progressive Web Apps for iOS, Android, and the web. Very promising Cordova alternative.
+* [BeeWare](https://github.com/beeware/toga) ⭐ 5,431 | 🐛 334 | 🌐 Python | 📅 2026-12-03 - Write native Android apps in Python using Toga and Briefcase.
 * [Apache Cordova](https://github.com/apache/cordova-android) ⭐ 3,792 | 🐛 105 | 🌐 JavaScript | 📅 2026-11-27 - Cordova based applications are, at the core, applications written with web technology: HTML, CSS and JavaScript.
 * [Solar2D](https://github.com/coronalabs/corona) ⭐ 2,903 | 🐛 205 | 🌐 C++ | 📅 2026-11-26 - Cross-platform framework for creating 2D games and apps (formerly Corona SDK).
 * [Flutter](https://flutter.dev/) - Google's mobile app SDK for high-quality native interfaces for Android and iOS in very quick time.
@@ -308,10 +308,10 @@ My personal recommendation is (for now) to use the Android SDK to build a native
 
 ### Kotlin Multiplatform
 
-* [Compose Multiplatform](https://github.com/JetBrains/compose-multiplatform) ⭐ 19,506 | 🐛 25 | 🌐 Kotlin | 📅 2026-12-01 - Jetpack Compose for iOS, Desktop, and Web built on Kotlin Multiplatform.
-* [KuiklyUI](https://github.com/Tencent-TDS/KuiklyUI) ⭐ 3,654 | 🐛 157 | 🌐 Kotlin | 📅 2026-12-01 - Kotlin Multiplatform UI framework supporting Android, iOS, and other platforms.
-* [Compose Hot Reload](https://github.com/JetBrains/compose-hot-reload) ⭐ 1,424 | 🐛 4 | 🌐 Kotlin | 📅 2026-12-01 - Hot reload for Compose Multiplatform, by JetBrains.
-* [Kotlin coding challenges](https://github.com/igorwojda/kotlin-coding-challenges) ⭐ 1,055 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-28 - Set of programming challenges thats helps to improve whiteboard coding and problem-solving skills.
+* [Compose Multiplatform](https://github.com/JetBrains/compose-multiplatform) ⭐ 19,511 | 🐛 28 | 🌐 Kotlin | 📅 2026-12-03 - Jetpack Compose for iOS, Desktop, and Web built on Kotlin Multiplatform.
+* [KuiklyUI](https://github.com/Tencent-TDS/KuiklyUI) ⭐ 3,655 | 🐛 155 | 🌐 Kotlin | 📅 2026-12-02 - Kotlin Multiplatform UI framework supporting Android, iOS, and other platforms.
+* [Compose Hot Reload](https://github.com/JetBrains/compose-hot-reload) ⭐ 1,424 | 🐛 3 | 🌐 Kotlin | 📅 2026-12-02 - Hot reload for Compose Multiplatform, by JetBrains.
+* [Kotlin coding challenges](https://github.com/igorwojda/kotlin-coding-challenges) ⭐ 1,055 | 🐛 1 | 🌐 Kotlin | 📅 2026-12-02 - Set of programming challenges thats helps to improve whiteboard coding and problem-solving skills.
 
 ## Build & Performance
 
@@ -322,7 +322,7 @@ My personal recommendation is (for now) to use the Android SDK to build a native
 
 ## Other Awesome Lists
 
-Other amazingly awesome lists can be found in the [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,819 | 🐛 68 | 🌐 Ruby | 📅 2024-06-02 list.
+Other amazingly awesome lists can be found in the [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,821 | 🐛 68 | 🌐 Ruby | 📅 2024-06-02 list.
 
 ## Contributing
 
@@ -330,4 +330,4 @@ Your contributions are always welcome! Please read the [contribution guidelines]
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
